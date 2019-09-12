@@ -33,7 +33,7 @@ git log --oneline
 git branch --delete --force
 git branch -D
 git branch -df
-> 使わなくなったブランチだが、コンフリクト起きて消せないとき有効
+# 使わなくなったブランチだが、コンフリクト起きて消せないとき有効
 
 # 通常
 git branch --delete 
