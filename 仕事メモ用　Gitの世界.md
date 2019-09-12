@@ -28,6 +28,7 @@ git log --oneline
 > 最新取得し、マージ処理を行う
 
 ## ローカルブランチ削除
+> コマンドの後ろにブランチ名を指定する
 ```vim
 # 強制削除
 git branch --delete --force
