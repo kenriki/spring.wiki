@@ -42,7 +42,7 @@ git branch hoge
 git branch --delete --force
 git branch -D
 git branch -df
-# 使わなくなったブランチだが、コンフリクト起きて消せないとき有効
+# 使わなくなったブランチだが、スタッシュ等をしないと消せないとき有効（別にスタッシュしなくていいときに便利）
 
 # 通常
 git branch --delete 
