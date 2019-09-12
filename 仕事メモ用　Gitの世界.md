@@ -27,6 +27,19 @@ git log --oneline
 ## git pull
 > 最新取得し、マージ処理を行う
 
+## ローカルブランチ削除
+```vim
+# 強制削除
+git branch --delete --force
+git branch -D
+git branch -df
+> 使わなくなったブランチだが、コンフリクト起きて消せないとき有効
+
+# 通常
+git branch --delete 
+
+```
+
 ## tig 
 または、tig --all
 > SourceTree のコマンド版のやつ
