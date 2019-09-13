@@ -137,7 +137,31 @@ set diff-highlight = true
 
 [https://github.com/jonas/tig/blob/master/tigrc](https://github.com/jonas/tig/blob/master/tigrc)
 
+## .gitのconfigでalias設定してコマンドを省略できる
 
+①　Git設定ファイルをオープン
+```vim
+cd .git
+vim config 
+```
+②　alias記述
+```vim
+# ・
+# ・
+# ・
+[alias]
+        # いい感じのグラフでログを表示
+    graph = log --graph --date=short --decorate=short --pretty=format:'%Cgreen%h %Creset%cd %Cblue%cn %Cred%d %Creset%s'
+        # 上の省略形
+    gr = log --graph --date=short --decorate=short --pretty=format:'%Cgreen%h %Creset%cd %Cblue%cn %Cred%d %Creset%s'
+    st = status
+    cm = commit
+        # Untracked filesを表示せず，not stagedと，stagedだけの状態を出力する
+    stt = status -uno
+        # 行ごとの差分じゃなくて，単語レベルでの差分を色付きで表示する
+    difff = diff --word-diff
+
+```
 
 
 
