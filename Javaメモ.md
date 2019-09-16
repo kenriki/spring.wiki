@@ -8,6 +8,8 @@
 
 [MyBatis スタートガイド](https://mybatis.org/mybatis-3/ja/getting-started.html)
 
+[Logback Classic Module ]](https://mvnrepository.com/artifact/ch.qos.logback/logback-classic/1.2.3)
+
 # +++ エラー対処メモ +++
 
 ## ライブラリ追加時に発生率高め
