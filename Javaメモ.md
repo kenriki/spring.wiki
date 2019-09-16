@@ -3,3 +3,21 @@
 [spring-boot-devtoolsで開発効率上げよう](https://qiita.com/IsaoTakahashi/items/f99d5f761d1d4190860d)
 
 [Spring Boot でログイン画面 + 一覧画面 + 登録画面の Webアプリケーションを作る ( その７ )( 検索/一覧画面 ( MyBatis-Spring版 ) 作成２ )](https://ksby.hatenablog.com/entry/2015/01/24/174819)
+
+[SEVERE: SLF4J: Class path contains multiple SLF4J bindings.](https://kikutaro777.hatenablog.com/entry/2013/05/29/211405)
+pom.xml で依存性確認、バージョンが合っているかどうか等、、
+
+```vim
+<dependency>
+    <groupId>net.sf.dozer</groupId>
+    <artifactId>dozer</artifactId>
+    <version>5.4.0</version>
+    <exclusions>
+        <exclusion>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-log4j12</artifactId>
+        </exclusion>
+    </exclusions>
+</dependency>
+```
+> クリーンビルドして実行したら、最初のエラー解消
