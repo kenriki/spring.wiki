@@ -9,6 +9,8 @@
 
 [SpringBoot + Spring JPAでデータベースに接続する](https://qiita.com/t-iguchi/items/685c0a1bb9b0e8ec68d2)
 
+[MySQL Workbench 連携](https://celtislab.net/archives/20130828/mysql-workbench-%E3%81%A7%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E3%81%AB%E6%8E%A5%E7%B6%9A%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B/)
+
 [SpringBoot+MySQL: dbに接続し、レコードを追加・表示する](https://morelia.tokyo/java/springboot-mysql-insert-select-data/)
 
 > Spring 公式ページ
