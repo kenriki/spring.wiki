@@ -9,7 +9,6 @@
 カウント処理
 ```vim
 var app = app || {
-    time: 0,
     count: 0,
     init: function(){
        var self = this;
