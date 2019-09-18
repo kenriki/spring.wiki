@@ -7,7 +7,7 @@
 
 > {1}  
 カウント処理
-```vim
+```html
 <div id="hoge"></div>
 ```
 
