@@ -51,7 +51,7 @@ xhr.onreadystatechange = function() {
 }
 
 ```
-> jquery を使った例
+> ↓jquery を使った例
 
 ```vim
 $.ajax({
