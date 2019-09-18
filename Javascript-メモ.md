@@ -22,6 +22,57 @@ var app = app || {
 window.onload = app.init();
 
 ```
-> {2}
+> {2} Ajaxは「Asynchronous JavaScript and XML」の略で、簡単に言うとJavaScriptでサーバー側と非同期通信を行うための技術になります。JavaScriptには、サーバーと非同期で通信するために「XMLHttpRequest()」というAPIが提供されています。
+
+```vim
+var xhr = new XMLHttpRequest();
+```
+
+> インスタンス「xhr」を使って、「どのサーバーに？」「どんな方法で？」「いつデータを取得するか？」を決めます。
+
+```vim
+xhr.open('GET', 'http://sample.com/test.json');
+
+xhr.send();
+ 
+xhr.onreadystatechange = function() {
+    if(xhr.readyState === 4 && xhr.status === 200) {
+ 
+        //データを取得後の処理を書く
+    }
+}
+```
+> jquery を使った例
+
+```vim
+$.ajax({
+    url: 【どのサーバーに？（サーバーのURLなど）】,
+    type: 【どんな方法で？（GET / POSTなど）】,
+ 
+    //通信状態に問題がないかどうか
+    success: function(data) {
+ 
+        //データ取得処理を書く
+ 
+    },
+    //通信エラーになった場合の処理
+    error: function(err) {
+ 
+        //エラー処理を書く
+ 
+    }
+});
+
+```
+
+
+
+
+
+
+
+
+
+
 
 
