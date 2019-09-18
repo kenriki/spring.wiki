@@ -6,6 +6,7 @@
 # サンプル集
 
 > {1}
+カウント処理
 ```vim
 var app = app || {
     time: 0,
@@ -22,7 +23,8 @@ var app = app || {
 window.onload = app.init();
 
 ```
-> {2} Ajaxは「Asynchronous JavaScript and XML」の略で、簡単に言うとJavaScriptでサーバー側と非同期通信を行うための技術になります。JavaScriptには、サーバーと非同期で通信するために「XMLHttpRequest()」というAPIが提供されています。
+> {2} 
+Ajaxは「Asynchronous JavaScript and XML」の略で、簡単に言うとJavaScriptでサーバー側と非同期通信を行うための技術になります。JavaScriptには、サーバーと非同期で通信するために「XMLHttpRequest()」というAPIが提供されています。
 
 ```vim
 var xhr = new XMLHttpRequest();
