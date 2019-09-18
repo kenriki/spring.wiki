@@ -8,6 +8,10 @@
 > {1}  
 カウント処理
 ```vim
+<div id="hoge"></div>
+```
+
+```vim
 var app = app || {
     count: 0,
     init: function(){
