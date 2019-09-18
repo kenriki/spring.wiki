@@ -13,22 +13,26 @@
 
 ```sample.js
 var app = app || {
+    time: 0,
     count: 0,
-    init: function(){
+    hoge: document.getElementById("hoge"),
+    load: function(){
        var self = this;
        self.count++;
-       document.getElementById("hoge").innerHTML = self.count;
+       hoge.innerHTML = self.count;
     },
- 
+    tickSecGo: function(){
+       var self = this;
+       self.time = setInterval(function(){
+          self.load(); 
+       },1000);
+    },
 };
 
-window.onload =  setInterval(function (){
-   app.init();
-   
-},1000);
+window.onload =  app.tickSecGo();
 
 ```
-[https://jsbin.com/jaqunopuli/edit?output](https://jsbin.com/jaqunopuli/edit?output)
+[https://jsbin.com/yoberiyoja/edit?js,output](https://jsbin.com/yoberiyoja/edit?js,output)
 
 > {2}   
 Ajaxは「Asynchronous JavaScript and XML」の略  
