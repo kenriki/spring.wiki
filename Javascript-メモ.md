@@ -25,6 +25,8 @@ window.onload =  setInterval(function (){
 },1000);
 
 ```
+[https://jsbin.com/jaqunopuli/edit?output](https://jsbin.com/jaqunopuli/edit?output)
+
 > {2}   
 Ajaxは「Asynchronous JavaScript and XML」の略  
 簡単に言うとJavaScriptでサーバー側と非同期通信を行うための技術になります。JavaScriptには、サーバーと非同期で通信するために「XMLHttpRequest()」というAPIが提供されています。
