@@ -8,13 +8,25 @@
 > {1}  
 カウント処理
 ```sample.html
-<div id="hoge"></div>
+<form>
+  <select name="select" onchange="app.changeSpeed(this);">
+    <option value="100">100</option>
+    <option value="500">500</option>
+    <option selected value="1000">1000</option>
+    <option value="5000">5000</option>
+    <option value="10000">10000</option>
+  </select>
+  <input type="button" value="stop" onclick="app.stop();">
+  <input type="button" value="start" onclick="app.tickSecGo();">
+</form>
+<div id="hoge"></div><div id="hoge"></div>
 ```
 
 ```sample.js
 var app = app || {
     time: 0,
     count: 0,
+    speed: 1000,
     hoge: document.getElementById("hoge"),
     load: function(){
        var self = this;
@@ -25,14 +37,25 @@ var app = app || {
        var self = this;
        self.time = setInterval(function(){
           self.load(); 
-       },1000);
+       },self.speed);
     },
+    changeSpeed: function(obj){
+      var self = this;
+      var idx = obj.selectedIndex;
+      var value = obj.options[idx].value; // 値
+      //alert(value);
+      self.speed = value;
+    },
+    stop: function(){
+      var self = this;
+      clearInterval(self.time);
+    }
 };
 
 window.onload =  app.tickSecGo();
 
 ```
-[https://jsbin.com/yoberiyoja/edit?js,output](https://jsbin.com/yoberiyoja/edit?js,output)
+[https://jsbin.com/yoberiyoja/edit?output](https://jsbin.com/yoberiyoja/edit?output)
 
 > {2}   
 Ajaxは「Asynchronous JavaScript and XML」の略  
