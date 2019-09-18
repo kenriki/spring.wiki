@@ -55,10 +55,10 @@ xhr.onreadystatechange = function() {
 
 ```vim
 $.ajax({
-  type: "get",
-  url: "test.json",
-  data: {name: 'chara'},
-  dataType: "json",
+    type: "get",
+    url: "test.json",
+    data: {name: 'chara'},
+    dataType: "json",
  
     //通信状態に問題がないかどうか
     success: function(data) {
