@@ -7,11 +7,11 @@
 
 > {1}  
 カウント処理
-```html
+```sample.html
 <div id="hoge"></div>
 ```
 
-```vim
+```sample.js
 var app = app || {
     count: 0,
     init: function(){
