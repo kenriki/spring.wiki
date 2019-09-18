@@ -13,14 +13,16 @@ var app = app || {
     count: 0,
     init: function(){
        var self = this;
-       self.time = setInterval(function (){
-   self.count++;
-},1000);
+       self.count++;
        document.getElementById("hoge").innerHTML = self.count;
     },
+ 
 };
 
-window.onload = app.init();
+window.onload =  setInterval(function (){
+   app.init();
+   
+},1000);
 
 ```
 > {2}   
