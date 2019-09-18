@@ -38,12 +38,18 @@ xhr.open('GET', 'http://sample.com/test.json');
 
 xhr.send();
  
+// コールバック関数はonreadystatechangedプロパティで設定
 xhr.onreadystatechange = function() {
-    if(xhr.readyState === 4 && xhr.status === 200) {
- 
-        //データを取得後の処理を書く
+  var result = document.getElementById('result');
+  if (xhr.readyState == 4) { // 通信の完了時
+    if (xhr.status == 200) { // 通信の成功時
+      result.innerHTML = xhr.responseText;
     }
+  }else{
+    result.innerHTML = "通信中...";
+  }
 }
+
 ```
 > jquery を使った例
 
