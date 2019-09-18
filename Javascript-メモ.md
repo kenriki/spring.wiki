@@ -16,10 +16,10 @@
     <option value="5000">5000</option>
     <option value="10000">10000</option>
   </select>
-  <input type="button" value="stop" onclick="app.stop();">
-  <input type="button" value="start" onclick="app.tickSecGo();">
+  <input type="button"  value="stop" onclick="app.stop();">
+  <input type="button" id="id_start" disabled="disabled" value="start" onclick="app.tickSecGo();app.start();">
 </form>
-<div id="hoge"></div><div id="hoge"></div>
+<div id="hoge"></div>
 ```
 
 ```sample.js
@@ -48,7 +48,11 @@ var app = app || {
     },
     stop: function(){
       var self = this;
+      document.getElementById("id_start").disabled = false;
       clearInterval(self.time);
+    },
+    start: function(){
+      document.getElementById("id_start").disabled = true;
     }
 };
 
