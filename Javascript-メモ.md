@@ -43,8 +43,12 @@ var app = app || {
       var self = this;
       var idx = obj.selectedIndex;
       var value = obj.options[idx].value; // 値
-      //alert(value);
+
       self.speed = value;
+      // alert(self.speed);
+      
+      document.getElementById("id_end").disabled = true;
+      
     },
     stop: function(){
       var self = this;
@@ -59,7 +63,7 @@ var app = app || {
 window.onload =  app.tickSecGo();
 
 ```
-[https://jsbin.com/yoberiyoja/edit?output](https://jsbin.com/yoberiyoja/edit?output)
+[https://jsbin.com/norewepewo/edit?output](https://jsbin.com/norewepewo/edit?output)
 
 > {2}   
 Ajaxは「Asynchronous JavaScript and XML」の略  
