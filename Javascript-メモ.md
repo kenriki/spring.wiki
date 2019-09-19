@@ -22,6 +22,26 @@
 <div id="hoge"></div>
 ```
 
+```style.css
+select {
+   margin : 20px;
+   width: 150px;
+}
+
+div[id="hoge"] {
+   margin : 20px;
+   font-size: 33px;
+}
+
+input[type="button"]{
+   width: 75px;
+}
+
+body{
+  background : #ccc;
+}
+```
+
 ```sample.js
 var app = app || {
     time: 0,
