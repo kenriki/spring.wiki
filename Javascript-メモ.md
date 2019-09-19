@@ -140,7 +140,7 @@ $.ajax({
 [https://jsfiddle.net/GRMule/WQXXT/](
 https://jsfiddle.net/GRMule/WQXXT/)
 
-> 進行状態のサンプル
+> ↓進行状態のサンプル
 
 ```vim
 $.ajax({
