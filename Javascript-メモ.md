@@ -140,6 +140,38 @@ $.ajax({
 [https://jsfiddle.net/GRMule/WQXXT/](
 https://jsfiddle.net/GRMule/WQXXT/)
 
+> 進行状態
+
+```vim
+$.ajax({
+    xhr: function() {
+        var xhr = new window.XMLHttpRequest();
+        xhr.upload.addEventListener("progress", function(evt) {
+            if (evt.lengthComputable) {
+                var percentComplete = evt.loaded / evt.total;
+                //Do something with upload progress here
+            }
+       }, false);
+
+       xhr.addEventListener("progress", function(evt) {
+           if (evt.lengthComputable) {
+               var percentComplete = evt.loaded / evt.total;
+               //Do something with download progress
+           }
+       }, false);
+
+       return xhr;
+    },
+    type: 'POST',
+    url: "/",
+    data: {},
+    success: function(data){
+        //Do something on success
+    }
+});
+
+```
+
 
 
 
