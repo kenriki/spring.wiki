@@ -5,8 +5,9 @@
 
 # サンプル集
 
-> {1}  
-カウント処理
+## {1}  
+> カウント処理  
+
 ```sample.html
 <form>
   <select name="select" onchange="app.changeSpeed(this);">
@@ -85,8 +86,8 @@ window.onload =  app.tickSecGo();
 ```
 [https://jsbin.com/norewepewo/edit?output](https://jsbin.com/norewepewo/edit?output)
 
-> {2}   
-Ajaxは「Asynchronous JavaScript and XML」の略  
+## {2}   
+> Ajaxは「Asynchronous JavaScript and XML」の略  
 簡単に言うとJavaScriptでサーバー側と非同期通信を行うための技術になります。JavaScriptには、サーバーと非同期で通信するために「XMLHttpRequest()」というAPIが提供されています。
 
 ```vim
@@ -172,6 +173,89 @@ $.ajax({
 
 ```
 
+## {3}  
+> Vue.js  
+
+> Vue.js、またはVueは、Webアプリケーションにおけるユーザーインターフェイスを構築するための、オープンソースのJavaScriptフレームワークである。他のJavaScriptライブラリを使用するプロジェクトへの導入において、容易になるように設計されている
+
+[https://jp.vuejs.org/index.html](https://jp.vuejs.org/index.html)
+
+> 基本の new Vue(), v-model, v-on について
+
+```sample.html
+<html>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/vue/2.5.22/vue.min.js'></script><!-- 2019-01-25 https://cdnjs.com/libraries/vue -->
+<body>
+
+<div id="vue_example"></div>
+
+<script>
+var vue_example = new Vue({
+  el: '#vue_example',
+
+  template: `<div>
+    <p>{{ message }}</p>
+    <input v-model="message" />
+    <button v-on:click="reverse()">Reverse</button>
+    </div>`,
+
+  data: {
+    message: 'Hello Vue.js!',
+  },
+
+  methods: {
+    reverse: function () {
+      this.message = this.message.split('').reverse().join('')
+    },
+  },
+})
+</script>
+</body>
+</html>
+
+```
+
+> v-for を使って配列を表示サンプル  
+
+```sample.html
+<html>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/vue/2.5.22/vue.min.js'></script><!-- 2019-01-21 https://cdnjs.com/libraries/vue -->
+<body>
+
+<div id="vue_example"></div>
+
+<script>
+var vue_example = new Vue({
+  el: '#vue_example',
+
+  template: `<div>
+    <ol><li v-for="(it,idx) in items">
+    {{ it }} <button v-on:click="del_item( idx )"> x </button>
+    </li></ol>
+    <input v-model="item" />
+    <button v-on:click="add_item()">Add Item</button>
+    </div>`,
+
+  data: {
+    items: [ 'aaa', 'bbb', 'ccc', ],
+    item: 'Hello Vue.js!',
+  },
+
+  methods: {
+    add_item: function () { this.items.push( this.item ) },
+    del_item: function ( _idx ) { this.items.splice( _idx, 1 ) }
+  }
+})
+
+</script>
+</body>
+</html>
+
+```
+
+> 参考リンク
+
+[https://qiita.com/yamazaki3104/items/c793d77a19f104c2a63e](https://qiita.com/yamazaki3104/items/c793d77a19f104c2a63e)
 
 
 
