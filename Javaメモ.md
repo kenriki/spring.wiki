@@ -25,6 +25,12 @@
 
 [Logback Classic Module](https://mvnrepository.com/artifact/ch.qos.logback/logback-classic/1.2.3)
 
+# resin server  
+> ResinもWindows版をインストールすることによって、Windows上でJSP環境を構築することが可能である。Linuxと同じく、cauchoモジュールを組み込むことでApacheにアドオンして動作させることも可能。Tomcatと同じくサービスから起動させることも可能であり、処理速度はTomcatより高速なので、Tomcatで遅いと感じているならこちらを試してみるとよい。ResinもJAVAのコンパイル環境が必要なため、事前にJDKをインストールしておく必要がある。
+　Resinは非商用利用なら無償で利用できるので、気軽に外部サーバ上でも運用することができる。しかしWindows用はWebサーバ自体セキュリティがUnixよりも貧弱なため、実際にインターネット上でWindows版JSPサーバを公開するのはあまり勧められるものではない。テスト環境としては最適である。
+
+[http://www.bitlink.co.jp/server/win_resin.htm](http://www.bitlink.co.jp/server/win_resin.htm)
+
 # +++ エラー対処メモ +++
 
 ## ライブラリ追加時に発生率高め
