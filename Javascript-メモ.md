@@ -215,6 +215,8 @@ var vue_example = new Vue({
 
 ```
 
+[https://codepen.io/yamazaki3104/pen/MZNXoK](https://codepen.io/yamazaki3104/pen/MZNXoK)
+
 > v-for を使って配列を表示サンプル  
 
 ```sample.html
@@ -252,6 +254,8 @@ var vue_example = new Vue({
 </html>
 
 ```
+[https://codepen.io/yamazaki3104/pen/zygLpL](https://codepen.io/yamazaki3104/pen/zygLpL)
+
 
 > 参考リンク
 
