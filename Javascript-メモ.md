@@ -281,7 +281,18 @@ https://qiita.com/hatappi/items/94d6f2746f853e67ce58)
 # {5}  API返却結果によってメニューを変える
 
 ```index.html
-<ul id="id_menu"></ul>
+<body>
+  <div id="id_header_div" class="style-bg">
+    <h1>タイトル</h1>
+  </div>
+  <div id="id_content_div" class="style-bg">
+    <ul id="id_menu">
+    </ul>
+    <div id="id_area" class="style-area"></div>
+  </div>
+  <div id="id_footer_div" class="style-bg">
+  </div>
+</body>
 ```
 
 ```style.css
