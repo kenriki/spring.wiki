@@ -353,7 +353,7 @@ var app = app || {
 
 window.onload = app.init();
 ```
-[https://jsbin.com/piyasisofa/edit?output](https://jsbin.com/piyasisofa/edit?output)
+[https://jsbin.com/koqadiqoke/edit?output](https://jsbin.com/koqadiqoke/edit?output)
 
 
 
