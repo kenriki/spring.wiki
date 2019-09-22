@@ -451,12 +451,4 @@ window.addEventListener('load', function() {
 });
 
 ```
-[https://jsbin.com/jekoqecuki/edit?output](https://jsbin.com/jekoqecuki/edit?output)
-
-
-
-
-
-
-
 
