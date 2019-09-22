@@ -278,6 +278,84 @@ https://qiita.com/hatappi/items/94d6f2746f853e67ce58)
 
 [https://qiita.com/shin_hayata/items/c01b7966ac0387a4dd23](https://qiita.com/shin_hayata/items/c01b7966ac0387a4dd23)
 
+# {5}  API返却結果によってメニューを変える
+
+```index.html
+<ul id="id_menu"></ul>
+```
+
+```style.css
+ul li {
+  list-style-type: none;
+  border-right: 1px solid #ccc;
+  float: left;
+  margin: 5px;
+  padding: 7px;
+  box-shadow: 5px 5px 0px 0px　rgba(0,0,0,0.6) inset;
+  background: rgb(45,55,100);
+  color: #fff;
+}
+
+ul li:hover {
+  transition: 0.3s;
+  list-style-type: none;
+  border-right: 1px solid #ccc;
+  float: left;
+  margin: 5px;
+  padding: 7px;
+  border-radius: 8px;
+  text-decoration: underline;
+  background: rgba(45,255,100,0.8);
+  color: #fff;
+  cursor:pointer;
+}
+
+a:link {
+  color: #fff;
+  text-decoration: none;
+}
+```
+
+```script.js
+var app = app || {
+  data: {
+     "test1":{
+         url: "./hoge1.html",
+         name: "hoge1",
+     },
+    "test2":{
+         url: "./hoge2.html",
+         name: "hoge2",
+     },
+    "test3":{
+         url: "./hoge3.html",
+         name: "hoge3",
+     },
+    "test4":{
+         url: "./hoge4.html",
+         name: "hoge4",
+     },
+  },
+  init : function(){
+    var self = this;
+    var html_menu = "";
+    var obj = self.data;
+    Object.keys(obj).forEach(function (key) {
+      //console.log("キー : " + key + ", 値 : " + obj[key]);
+      html_menu += "<li><a href="+obj[key]['url']+">"+
+      obj[key]['name']+"</a></li>";
+    });
+    
+    document.getElementById("id_menu").innerHTML = html_menu;
+  },
+  
+};
+
+window.onload = app.init();
+```
+[https://jsbin.com/piyasisofa/edit?output](https://jsbin.com/piyasisofa/edit?output)
+
+
 
 
 
