@@ -296,14 +296,18 @@ https://qiita.com/hatappi/items/94d6f2746f853e67ce58)
 ```
 
 ```style.css
+body {
+  background: rgb(122,122,122);;
+}
+
 ul li {
   list-style-type: none;
   border-right: 1px solid #ccc;
   float: left;
-  margin: 5px;
+  margin: 3px;
   padding: 7px;
-  box-shadow: 5px 5px 0px 0px　rgba(0,0,0,0.6) inset;
-  background: rgb(45,55,100);
+  box-shadow: 8px 8px 0px 0px　rgba(0,0,0,0.6) inset;
+  background: rgb(200,200,200);
   color: #fff;
 }
 
@@ -312,7 +316,7 @@ ul li:hover {
   list-style-type: none;
   border-right: 1px solid #ccc;
   float: left;
-  margin: 5px;
+  margin: 3px;
   padding: 7px;
   border-radius: 8px;
   text-decoration: underline;
@@ -325,26 +329,90 @@ a:link {
   color: #fff;
   text-decoration: none;
 }
+
+.style-menu{
+  margin: 5px;
+}
+
+#id_menu {
+  margin: 20px 10px 10px 10px;
+}
+
+.style-area {
+  width: 100%;
+  height:100%;
+  padding:30px 15px;
+  clear: both;
+  background: rgba(230,230,230,0.34);
+  border-radius: 8px;
+}
+
+#id_header_div {
+  background: rgb(12,152,122);
+  color: #fff;
+}
+
+#id_footer_div {
+  background: rgb(122,122,122);
+}
 ```
 
 ```script.js
 var app = app || {
   data: {
      "test1":{
-         url: "./hoge1.html",
+         id:"id_hoge1",
+         class:"style-menu",
+         url: "#",
          name: "hoge1",
      },
     "test2":{
-         url: "./hoge2.html",
+         id:"id_hoge2",
+         class:"style-menu",
+         url: "#",
          name: "hoge2",
      },
     "test3":{
-         url: "./hoge3.html",
+         id:"id_hoge3",
+         class:"style-menu",
+         url: "#",
          name: "hoge3",
      },
     "test4":{
-         url: "./hoge4.html",
+         id:"id_hoge4",
+         class:"style-menu",
+         url: "#",
          name: "hoge4",
+     },
+    "test5":{
+         id:"id_hoge5",
+         class:"style-menu",
+         url: "#",
+         name: "hoge5",
+     },
+    "test6":{
+         id:"id_hoge6",
+         class:"style-menu",
+         url: "#",
+         name: "hoge6",
+     },
+    "test7":{
+         id:"id_hoge7",
+         class:"style-menu",
+         url: "#",
+         name: "hoge7",
+     },
+    "test8":{
+         id:"id_hoge8",
+         class:"style-menu",
+         url: "#",
+         name: "hoge8",
+     },
+    "test9":{
+         id:"id_hoge9",
+         class:"style-menu",
+         url: "#",
+         name: "hoge9",
      },
   },
   init : function(){
@@ -353,16 +421,35 @@ var app = app || {
     var obj = self.data;
     Object.keys(obj).forEach(function (key) {
       //console.log("キー : " + key + ", 値 : " + obj[key]);
-      html_menu += "<li><a href="+obj[key]['url']+">"+
+      html_menu += "<li><a href="+obj[key]['url']+
+        " id="+obj[key]['id']+" class="+obj[key]['class']+">"+
       obj[key]['name']+"</a></li>";
     });
+    
     
     document.getElementById("id_menu").innerHTML = html_menu;
   },
   
 };
 
-window.onload = app.init();
+
+window.addEventListener('load', function() {
+  app.init();
+  
+  var obj = app.data;
+  
+  Object.keys(obj).forEach(function (key) {
+      
+      document.getElementById(obj[key]['id'])
+        .addEventListener('click', function() {
+          //alert(obj[key]['name']);
+          document.getElementById("id_area").innerHTML = obj[key]['name'];
+        });
+  });
+  
+  
+});
+
 ```
 [https://jsbin.com/koqadiqoke/edit?output](https://jsbin.com/koqadiqoke/edit?output)
 
