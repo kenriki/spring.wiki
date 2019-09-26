@@ -86,6 +86,36 @@ window.onload =  app.tickSecGo();
 ```
 [https://jsbin.com/norewepewo/edit?output](https://jsbin.com/norewepewo/edit?output)
 
+## {1.1} カウント処理 別パターン
+```script.js
+var testModule = (function(){
+    var counter = 0 ;
+    return { 
+        incrementCounter : function () { 
+            return ++ counter; 
+        }, 
+        resetCounter : function () { 
+            console . log ( "counter value prior to reset: " + counter ); 
+            counter = 0; 
+        } 
+    }; 
+})();
+
+// Increment our counter 
+testModule.incrementCounter(); 
+
+// Check the counter value and reset 
+// Outputs: 1 
+testModule.resetCounter();
+
+```
+```bash
+"counter value prior to reset: 1"
+```
+
+[https://jsbin.com/hefalenike/edit?console](https://jsbin.com/hefalenike/edit?console)
+
+
 ## {2}   
 > Ajaxは「Asynchronous JavaScript and XML」の略  
 簡単に言うとJavaScriptでサーバー側と非同期通信を行うための技術になります。JavaScriptには、サーバーと非同期で通信するために「XMLHttpRequest()」というAPIが提供されています。
@@ -262,7 +292,7 @@ var vue_example = new Vue({
 
 [https://qiita.com/yamazaki3104/items/c793d77a19f104c2a63e](https://qiita.com/yamazaki3104/items/c793d77a19f104c2a63e)
 
-# {4} spring とangular-cli
+## {4} spring とangular-cli
 
 > Angular2を手軽に始められるangular-cliからUIフレームワークをいれるまで  
 
@@ -278,7 +308,7 @@ https://qiita.com/hatappi/items/94d6f2746f853e67ce58)
 
 [https://qiita.com/shin_hayata/items/c01b7966ac0387a4dd23](https://qiita.com/shin_hayata/items/c01b7966ac0387a4dd23)
 
-# {5}  API返却結果によってメニューを変える
+## {5}  API返却結果によってメニューを変える
 
 ```index.html
 <body>
@@ -453,7 +483,7 @@ window.addEventListener('load', function() {
 ```
 [https://jsbin.com/yumesiheci/edit?output](https://jsbin.com/yumesiheci/edit?output)
 
-# {6} createElement で動的DOM作成  
+## {6} createElement で動的DOM作成  
 
 ```script.js
 var app = app || {
