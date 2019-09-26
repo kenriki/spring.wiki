@@ -10,6 +10,8 @@
 
 [https://app.codegrid.net/entry/shadow-dom-concepts](https://app.codegrid.net/entry/shadow-dom-concepts)
 
+[https://www.html5rocks.com/ja/tutorials/webcomponents/shadowdom-201/](https://www.html5rocks.com/ja/tutorials/webcomponents/shadowdom-201/)
+
 # 開発用リンク集
 
 [動的に作成した要素にCSSを反映させるにはどうすればよいか](https://teratail.com/questions/44017)
