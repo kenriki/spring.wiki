@@ -7,6 +7,8 @@
 > 既存技術と競合しない
 > ReactやVueと言ったUIライブラリと共存可能
 
+[https://qiita.com/s-yoshida/items/056c23b1dc25e0ac7555](https://qiita.com/s-yoshida/items/056c23b1dc25e0ac7555)
+
 ## 一例
 ### Shadow DOM
 > JavaScriptフレームワークでは決して実現できないカプセル化を、ブラウザの実装機能として提供してくれます。  
