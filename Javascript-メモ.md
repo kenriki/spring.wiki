@@ -1,4 +1,9 @@
 
+# Shadow DOM
+> JavaScriptフレームワークでは決して実現できないカプセル化を、ブラウザの実装機能として提供してくれます。
+
+[https://app.codegrid.net/entry/shadow-dom-concepts](https://app.codegrid.net/entry/shadow-dom-concepts)
+
 # リンク集
 
 [動的に作成した要素にCSSを反映させるにはどうすればよいか](https://teratail.com/questions/44017)
