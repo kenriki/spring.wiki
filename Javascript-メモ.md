@@ -453,3 +453,48 @@ window.addEventListener('load', function() {
 ```
 [https://jsbin.com/yumesiheci/edit?output](https://jsbin.com/yumesiheci/edit?output)
 
+# {6} createElement で動的DOM作成  
+
+```script.js
+var app = app || {
+  init : function(){
+     var self = this;
+     
+     self.createTag("h1","タイトル");
+    
+     self.createTag("h2","サブタイトル");
+    
+     self.createTag("div","Hi there and greetings!","color:red","id_text01");
+    
+     self.createTag("div","sample","font-size:15pt;");
+  },
+  createTag: function(tag,val,style,id){
+     // 新しい div 要素を作成します 
+     var newDiv = document.createElement(tag); 
+     // いくつかの内容を与えます 
+     var newContent = document.createTextNode(val); 
+     // テキストノードを新規作成した div に追加します
+     newDiv.appendChild(newContent);
+    
+     if(style !== undefined){
+       newDiv.style = style;
+     }
+    
+     if(id !== undefined){
+       newDiv.id = id;
+     }
+    
+     // DOM に新しく作られた要素とその内容を追加します 
+     var currentDiv = document.getElementById("div1"); 
+     document.body.insertBefore(newDiv, currentDiv); 
+
+  }
+
+};
+
+window.addEventListener('load',function(){
+  app.init();
+});
+
+```
+[https://jsbin.com/vitaxituge/edit?js,output](https://jsbin.com/vitaxituge/edit?js,output)
