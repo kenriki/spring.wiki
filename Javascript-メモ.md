@@ -606,5 +606,16 @@ function sphone_Distinct(regstr , sphoneList){
 }
 
 
+if(sphone_flg){
+	par = location.href.split("?");
+	par[1] = par[1].replace(/&*(sphone_mode=pc|device_mode=pc)/g, "");
+	par[1] = par[1].replace(/^&/g, "");
+	if(par[1]){
+		par[1] = "sphone/?" + par[1];
+	}else{
+		par[1] = "sphone/";
+	}
+	document.write("<div id=\"toSmartPhoneSite\"><a href=\"" + par[1] + "\" target=\"_top\">スマートフォンサイトはこちら</a></div>");
+}
 
 ```
