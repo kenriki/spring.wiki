@@ -556,14 +556,6 @@ window.addEventListener('load',function(){
 ## {7} PC、スマホ振り分け、デバイス対応
 
 ```script.js
-var sphone_mode_param = "sphone_mode=pc";
-var sphone_flg = sphone_getUserAgent();
-var sphone_kind;
-var sphone_Android_EXP_List = new Array(
-	"HTCX06HT"
-);
-
-
 
 function sphone_getUserAgent(){
 	
