@@ -620,3 +620,56 @@ if(sphone_flg){
 });
 
 ```
+## {8} 
+> {7}の続き  
+
+```script.js
+
+//CSS
+var cssImport=document.createElement("link");
+cssImport.rel="stylesheet";
+cssImport.type="text\/css";
+cssImport.href="/Top09/common/css/pc2smartphone.css";
+document.getElementsByTagName("head")[0].appendChild(cssImport);
+```
+
+## {9}
+
+```script.js
+sphone_pc2sphone();
+
+function sphone_pc2sphone(){
+
+	var sphone_param = null;
+	var sphone_params = window.top.location.search.substr(1).split("&");
+	for (var i=0; i<sphone_params.length; i++){
+		var pos = sphone_params[i].indexOf('=');
+
+		if (pos > 0){
+			var key = sphone_params[i].substring(0,pos+1);
+			var val = sphone_params[i].substring(pos+1);
+			
+			var str = key + val;
+			if (str == "sphone_mode=pc" || str == "device_mode=pc") sphone_param = str;
+
+		}
+	}
+
+	if(sphone_flg == 1){
+		if(sphone_param == null){
+			par = location.href.split("?");
+			if(par[1]){
+				window.top.location.href = "sphone/?"+par[1];
+			}else{
+				window.top.location.href = "sphone/";
+			}
+			location.target="_top";
+			//location.href="sphone/";
+		}
+	}
+	
+	return;
+	
+}
+
+```
