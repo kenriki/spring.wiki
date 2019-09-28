@@ -553,7 +553,7 @@ window.addEventListener('load',function(){
 ```
 [https://jsbin.com/vitaxituge/edit?js,output](https://jsbin.com/vitaxituge/edit?js,output)
 
-## {7} PC、スマホ振り分け
+## {7} PC、スマホ振り分け、デバイス対応
 
 ```script.js
 var sphone_mode_param = "sphone_mode=pc";
