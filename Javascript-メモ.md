@@ -571,7 +571,7 @@ function sphone_getUserAgent(){
 		sphone_kind = 2;
 	}else if(navigator.userAgent.indexOf("Android") != -1){
 		sphone_flg = sphone_Distinct("Mobile",sphone_Android_EXP_List);
-		sphone_kind = (tvasahi_sphone_flg == 0) ? 4 : 3;
+		sphone_kind = (sphone_flg == 0) ? 4 : 3;
 	}else{
 		sphone_flg = 0;
 		sphone_kind = 0;
