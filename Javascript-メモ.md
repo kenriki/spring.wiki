@@ -605,7 +605,7 @@ function sphone_Distinct(regstr , sphoneList){
 	return reg_flg;
 }
 
-
+window.addEventListener('load',function(){
 if(sphone_flg){
 	par = location.href.split("?");
 	par[1] = par[1].replace(/&*(sphone_mode=pc|device_mode=pc)/g, "");
@@ -617,5 +617,6 @@ if(sphone_flg){
 	}
 	document.write("<div id=\"toSmartPhoneSite\"><a href=\"" + par[1] + "\" target=\"_top\">スマートフォンサイトはこちら</a></div>");
 }
+});
 
 ```
