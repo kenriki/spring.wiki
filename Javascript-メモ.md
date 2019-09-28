@@ -621,7 +621,7 @@ if(sphone_flg){
 
 ```
 ## {8} 
-> {7}の続き  
+> cssファイル 自動生成
 
 ```script.js
 
@@ -634,6 +634,7 @@ document.getElementsByTagName("head")[0].appendChild(cssImport);
 ```
 
 ## {9}
+> {7}の続き  
 
 ```script.js
 sphone_pc2sphone();
