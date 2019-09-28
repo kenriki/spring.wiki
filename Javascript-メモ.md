@@ -559,6 +559,11 @@ window.addEventListener('load',function(){
 var sphone_mode_param = "sphone_mode=pc";
 var sphone_flg = sphone_getUserAgent();
 var sphone_kind;
+var sphone_Android_EXP_List = new Array(
+	"HTCX06HT"
+);
+
+
 
 function sphone_getUserAgent(){
 	
@@ -599,6 +604,7 @@ function sphone_Distinct(regstr , sphoneList){
 	
 	return reg_flg;
 }
+
 
 
 ```
