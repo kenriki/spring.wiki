@@ -606,6 +606,14 @@ function sphone_Distinct(regstr , sphoneList){
 }
 
 window.addEventListener('load',function(){
+
+var sphone_mode_param = "sphone_mode=pc";
+var sphone_flg = sphone_getUserAgent();
+var sphone_kind;
+var sphone_Android_EXP_List = new Array(
+	"HTCX06HT"
+);
+
 if(sphone_flg){
 	par = location.href.split("?");
 	par[1] = par[1].replace(/&*(sphone_mode=pc|device_mode=pc)/g, "");
