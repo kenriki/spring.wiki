@@ -552,3 +552,53 @@ window.addEventListener('load',function(){
 
 ```
 [https://jsbin.com/vitaxituge/edit?js,output](https://jsbin.com/vitaxituge/edit?js,output)
+
+## {7} PC、スマホ振り分け
+
+```script.js
+var sphone_mode_param = "sphone_mode=pc";
+var sphone_flg = sphone_getUserAgent();
+var sphone_kind;
+
+function sphone_getUserAgent(){
+	
+	var sphone_flg	= 0;
+	if(navigator.userAgent.indexOf("iPhone") != -1){
+		sphone_flg = 1;
+		sphone_kind = 1;
+	}else if(navigator.userAgent.indexOf("iPod") != -1){
+		sphone_flg = 1;
+		sphone_kind = 2;
+	}else if(navigator.userAgent.indexOf("Android") != -1){
+		sphone_flg = sphone_Distinct("Mobile",sphone_Android_EXP_List);
+		sphone_kind = (tvasahi_sphone_flg == 0) ? 4 : 3;
+	}else{
+		sphone_flg = 0;
+		sphone_kind = 0;
+	}
+
+	return sphone_flg;
+
+}
+
+function sphone_Distinct(regstr , sphoneList){
+
+	var reg_flg = 0;
+
+	if(navigator.userAgent.indexOf(regstr) != -1){
+		reg_flg = 1;
+	}else{
+		var cnt = sphoneList.length;
+		for(var i = 0; i < cnt; i++){
+			if(navigator.userAgent.indexOf(sphoneList[i]) != -1){
+				reg_flg = 1;
+				break;
+			}
+		}
+	}
+	
+	return reg_flg;
+}
+
+
+```
