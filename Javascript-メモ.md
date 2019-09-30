@@ -676,6 +676,27 @@ function sphone_pc2sphone(){
 ```
 ## {8} Chart.js サンプル  
 
+```index.html
+<canvas id="myChart"></canvas>
+<form>
+  <div>
+    <select id="id_select_1">
+      <option value="data1">data1</option>
+      <option value="data2">data2</option>
+      <option value="data3">data3</option>
+      <option value="data4">data4</option>
+      <option value="data5">data5</option>
+    </select>
+  </div>
+  <div>
+    <input type="button" value="再描画" onclick="drawSet(document.getElementById('id_select_1').value);">
+  </div>
+</form>
+<script src="https://code.jquery.com/jquery-3.1.0.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@2.8.0"></script>
+
+```
+
 ```script.js
 
 var app = app || {
