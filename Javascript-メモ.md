@@ -674,3 +674,76 @@ function sphone_pc2sphone(){
 }
 
 ```
+## {8} Chart.js サンプル  
+
+```script.js
+
+var app = app || {
+   chart: '',
+   init:function(){
+      var self = this;
+      var ctx = document.getElementById('myChart').getContext('2d');
+      self.chart = new Chart(ctx, {
+        // 作成したいチャートタイプ
+        type: 'line',
+  
+        // データセットの情報
+        data: {
+            labels: [
+                     "January", 
+                     "February", 
+                     "March", 
+                     "April",
+                     "May", 
+                     "June",
+                     "July",
+                     "August",
+                     "September",
+                     "October",
+                     "November",
+                     "December"
+            ],
+            datasets: [{
+                label: "My First dataset",
+                backgroundColor: 'rgb(255, 99, 132)',
+                borderColor: 'rgb(255, 99, 132)',
+                data: self.setData,
+            }]
+        },
+
+        // 設定オプションはここに
+        options: {}
+      });
+  },
+  setData : [0, 10, 5, 2, 20, 30, 45, 5, 2, 20, 30, 45],
+};
+
+// 再描画ボタン押下
+function drawSet(data){
+  app.chart.destroy();
+  
+  if(data === "data1"){
+    app.setData = [0, 10, 5, 2, 20, 30, 45, 5, 2, 20, 30, 45];
+  }
+  else if(data === "data2"){
+    app.setData = [0, 0, 5, 2, 20, 30, 45, 5, 2, 20, 30, 45];
+  }
+  else if(data === "data3"){
+    app.setData = [0, 30, 5, 2, 20, 30, 45, 5, 2, 20, 30, 45];
+  }
+  else if(data === "data4"){
+    app.setData = [0, 40, 5, 2, 20, 30, 45, 5, 2, 20, 30, 45];
+  }
+  else {
+    app.setData = [0, 10, 15, 2, 20, 30, 45, 5, 2, 20, 30, 45];
+  }
+  
+  app.init();
+  
+}
+
+window.addEventListener('load',function(){
+   app.init();
+});
+```
+[https://jsbin.com/yeyajukaci/edit?js,output](https://jsbin.com/yeyajukaci/edit?js,output)
