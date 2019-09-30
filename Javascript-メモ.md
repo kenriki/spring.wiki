@@ -674,7 +674,7 @@ function sphone_pc2sphone(){
 }
 
 ```
-## {8} Chart.js サンプル  
+## {8} Chart.js サンプル  Line
 
 ```index.html
 <canvas id="myChart"></canvas>
@@ -768,3 +768,174 @@ window.addEventListener('load',function(){
 });
 ```
 [https://jsbin.com/yeyajukaci/edit?js,output](https://jsbin.com/yeyajukaci/edit?js,output)
+
+## {9} Chart.js Bubble
+```index.html
+<canvas id="myChart"></canvas>
+<form>
+  <div>
+    <select id="id_select_1">
+      <option value="data1">data1</option>
+      <option value="data2">data2</option>
+      <option value="data3">data3</option>
+      <option value="data4">data4</option>
+      <option value="data5">data5</option>
+    </select>
+  </div>
+  <div>
+    <input type="button" value="再描画" onclick="drawSet(document.getElementById('id_select_1').value);">
+  </div>
+  <div>
+    <input type="button" value="選択されたデータを消す" onclick="clearCanvas(document.getElementById('id_select_1').value);">
+  
+  </div>
+  
+</form>
+<script src="https://code.jquery.com/jquery-3.1.0.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@2.8.0"></script>
+
+```
+
+``` script.js
+
+var app = app || {
+   chart: '',
+   init:function(){
+      var self = this;
+      var ctx = document.getElementById('myChart').getContext('2d');
+      self.chart = new Chart(ctx, {
+        // 作成したいチャートタイプ
+        type: 'bubble',
+  
+        // データセットの情報
+        data: {
+
+            datasets: [
+            {
+               // データ(1個目)
+               data: [self.setData1 ,],
+               // 色（1個目）
+               backgroundColor:[ "rgb(141,63,223)" ],
+               // ラベル
+               label: ["test1"] 
+            },
+            {
+                // データ(2個目)
+                data: [self.setData2 ,],
+                // 色（2個目）
+                backgroundColor:[ "rgb(141,29,73)"],
+                // ラベル（2個目）
+                label: ["test2"]  
+            },
+            {
+                // データ(3個目)
+                data: [self.setData3 ,],
+                // 色（3個目）
+                backgroundColor:["rgb(16,20,73)"],
+                // ラベル（3個目）
+                label: ["test3"]  
+            },
+            {
+                // データ(4個目)
+                data: [self.setData4 ,],
+                // 色（4個目）
+                backgroundColor:["rgb(136,120,3)"],
+                // ラベル（4個目）
+                label: ["test4"]  
+            },
+            {
+                // データ(5個目)
+                data: [self.setData5 ,],
+                // 色（5個目）
+                backgroundColor:["rgb(16,230,73)"],
+                // ラベル（5個目）
+                label: ["test5"]  
+            }
+        ]
+        },
+
+        // 設定オプションはここに
+        options: {
+          // タイトル
+          title: {
+            display: true,
+            text: 'バブルチャートテスト'
+          },
+          // スケール
+          scales: {
+              // x軸
+              xAxes: [{
+                  ticks: {max: 50, min: 0,stepSize: 10}
+              }],
+              // x軸
+              yAxes: [{
+                  ticks: {max: 50,min: 0,stepSize: 10}
+              }]
+          },
+          // tooltip
+          tooltips: {
+              callbacks: {
+                 label: function(t, d) {
+                    var rLabel = d.datasets[t.datasetIndex].data[t.index].r;
+                    return d.datasets[t.datasetIndex].label + 
+                           ': (x軸:' + t.xLabel + ', y軸:' + t.yLabel + ', 円の大きさ:' + rLabel + ')';
+                 }
+              }
+           }
+        }
+      });
+  },
+  setData : {x:10,y:22,r:8},
+};
+
+// 再描画ボタン押下
+function drawSet(data){
+  app.chart.destroy();
+  
+  if(data === "data1"){
+    app.setData1 = {x:15,y:20,r:5};
+  }
+  else if(data === "data2"){
+    app.setData2 = {x:25,y:22,r:5};
+  }
+  else if(data === "data3"){
+    app.setData3 = {x:50,y:22,r:5};
+  }
+  else if(data === "data4"){
+    app.setData4 = {x:30,y:20,r:5};
+  }
+  else{
+    app.setData5 = {x:16,y:10,r:5};
+  }
+  
+  app.init();
+  
+}
+
+function clearCanvas(data){
+  
+  if(data === "data1"){
+    app.setData1 = {};
+  }
+  else if(data === "data2"){
+    app.setData2 = {};
+  }
+  else if(data === "data3"){
+    app.setData3 = {};
+  }
+  else if(data === "data4"){
+    app.setData4 = {};
+  }
+  else{
+    app.setData5 = {};
+  }
+  
+  app.init();
+  
+}
+
+window.addEventListener('load',function(){
+   app.init();
+});
+```
+[https://jsbin.com/wineyetuma/edit?output](https://jsbin.com/wineyetuma/edit?output)
