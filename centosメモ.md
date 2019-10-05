@@ -42,5 +42,10 @@ Oct 05 10:12:21 localhost.localdomain systemd[1]: Started The Apache HTTP Server
 Hint: Some lines were ellipsized, use -l to show in full.
 ```
 
-> 参考  
+# 参考  
+
+## Apache httpd  
 [https://www.rem-system.com/httpd-ius-install/](https://www.rem-system.com/httpd-ius-install/)
+
+## vagrantのネットワークについて  
+[https://qiita.com/ftakao2007/items/0ec05c2ef3c14cdbea11](https://qiita.com/ftakao2007/items/0ec05c2ef3c14cdbea11)
