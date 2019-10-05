@@ -21,7 +21,7 @@ public (active)
 
 [root@localhost /]# systemctl start httpd
 [root@localhost /]# systemctl status httpd
-œ httpd.service - The Apache HTTP Server
+ÂÅ“ httpd.service - The Apache HTTP Server
    Loaded: loaded (/usr/lib/systemd/system/httpd.service; disabled; vendor preset: disabled)
    Active: active (running) since Sat 2019-10-05 10:12:21 UTC; 9s ago
      Docs: man:httpd(8)
@@ -42,5 +42,5 @@ Oct 05 10:12:21 localhost.localdomain systemd[1]: Started The Apache HTTP Server
 Hint: Some lines were ellipsized, use -l to show in full.
 ```
 
-> Ql  
+> å‚è€ƒ  
 [https://www.rem-system.com/httpd-ius-install/](https://www.rem-system.com/httpd-ius-install/)
