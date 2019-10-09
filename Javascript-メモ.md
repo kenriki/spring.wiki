@@ -991,5 +991,5 @@ $(function() {
 });
 ```
 [https://jsbin.com/coxefomeba/edit?output](https://jsbin.com/coxefomeba/edit?output)  
-[https://webllica.com/jquery-ui-datepicker-select-pulldown/](https://webllica.com/jquery-ui-datepicker-select-pulldown/)
+[https://webllica.com/jquery-ui-datepicker-select-pulldown/](https://webllica.com/jquery-ui-datepicker-select-pulldown/)  
 [https://www.bugspray.co.jp/15](https://www.bugspray.co.jp/15)
