@@ -946,6 +946,21 @@ window.addEventListener('load',function(){
 <input type="text" id="xxdate" />
 ```
 
+```style.css
+/* 年プルダウンの変更 */
+select.ui-datepicker-year{
+  height: 2em!important;      /* 高さ調整 */
+  margin-right:5px!important; /* 「年」との余白設定 */
+  width:70px!important;       /* 幅調整 */
+}
+/* 月プルダウンの変更 */
+select.ui-datepicker-month{
+  height: 2em!important;      /* 高さ調整 */
+  margin-left:5px!important;  /* 「年」との余白設定 */
+  width:70px!important;       /* 幅調整 */
+}
+```
+
 ```script.js
 $(function() {
   $("#xxdate").datepicker( {
