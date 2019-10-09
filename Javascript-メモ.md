@@ -939,3 +939,7 @@ window.addEventListener('load',function(){
 });
 ```
 [https://jsbin.com/wineyetuma/edit?output](https://jsbin.com/wineyetuma/edit?output)
+
+## jQuery UI の Datepicker で年月をプルダウンから選択する方法
+
+[https://webllica.com/jquery-ui-datepicker-select-pulldown/](https://webllica.com/jquery-ui-datepicker-select-pulldown/)
