@@ -24,6 +24,6 @@ Java, JavaScript, HTML5,CSS3
 1. Java Spring boot , AWS
 2. PHP (ZendFrameWork)
 3. Java Spring boot 
-4. Java IBM WebSphere Strutsu  
+4. Java IBM WebSphere Struts  
 
 
