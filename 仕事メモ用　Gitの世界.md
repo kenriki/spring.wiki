@@ -23,7 +23,36 @@ git log --oneline
 
 ```
 ## git fetch 
-> マージ処理をしないで最新取得
+> マージ処理をしないで最新取得  
+
+1. ブランチをmasterブランチに切替  
+```bash
+git checkout master
+
+```
+2. fetch で最新状況を取得  
+```bash
+git fetch
+
+```
+
+3. ブランチを開発用のdevelopブランチに切替  
+```bash
+git checkout develop 
+
+```
+
+4. fetch内容を適用
+
+> git branch で今のブランチの場所を確認しておくと分かりやすい  
+
+```bash
+git branch
+
+git merge origin/master 
+
+```
+
 ## git pull
 > 最新取得し、マージ処理を行う
 
