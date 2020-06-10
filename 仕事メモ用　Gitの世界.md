@@ -195,7 +195,7 @@ vim config
         # Untracked filesを表示せず，not stagedと，stagedだけの状態を出力する
     stt = status -uno
         # 行ごとの差分じゃなくて，単語レベルでの差分を色付きで表示する
-    difff = diff --word-diff
+    #difff = diff --word-diff
 
 ```
 
