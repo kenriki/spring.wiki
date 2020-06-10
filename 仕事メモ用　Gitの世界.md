@@ -6,6 +6,10 @@
 + .vimrcの内容を文面修正
 ```
 
+## gitとは  
+> gitの図解
+![Git とは](https://slonoed.net/static/a61ce80cfa75d275018367bd6ac58d08/0710b/1.png)
+
 ```vim
 
 # ブランチを指定してリモートリポジトリをクローン
