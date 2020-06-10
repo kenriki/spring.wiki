@@ -2,13 +2,14 @@
 
 ```diff
 + git 図解追加
++ git commit, git pushの説明を追加
 + git cloneのメモを追加
-- .vimrcの内容をコメント化
+- .vimrcの内容
 + .vimrcの内容を文面修正
 ```
 
 ## gitとは  
-> gitの図解
+> gitの図解  
 ![Git とは](https://slonoed.net/static/a61ce80cfa75d275018367bd6ac58d08/0710b/1.png)
 
 ```vim
@@ -63,19 +64,38 @@ git checkout develop
 
 4. fetch内容を適用
 
-> git branch で今のブランチの場所がチェックアウトされたところになっているか確認しておくと分かりやすい  
+> git branch で今のブランチの場所がチェックアウトされたところになっているか確認しておくと分かりやすい
+
+```bash
+git merge origin/master 
+```
+---
+
+## 今のブランチの場所
 
 ```bash
 git branch
+```
 
-git merge origin/master 
+## 全ブランチ
+```bash
+git branch --all
+```
+
+## チェックアウト先のブランチにマージをするとき
+```bash
+git checkout  develop
+git merge feature/branch_tarou
 
 ```
 
+![git push](./img/1.png)
 
+## git push
+> ローカルリポジトリからリモートリポジトリに転送すること
 
 ## git pull
-> 最新取得し、マージ処理を行う
+> fetchとは違って、最新取得後にマージ処理を行う
 
 ## ローカルブランチ作成
 ```vim
@@ -185,7 +205,7 @@ color  diff-chunk        black   white
 #set diff-highlight = true
 
 ```
-![tig画面](https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.amazonaws.com%2F0%2F35965%2Ffa27f199-41ff-2be9-4b90-b2628b210ec6.png?ixlib=rb-1.2.2&auto=format&gif-q=60&q=75&s=d670456f4df6fc5b65540a0e7b11e425)
+![tig画面](https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.amazonaws.com%2F0%2F35965%2Ffa27f199-41ff-2be9-4b90-b2628b210ec6.png?ixlib=rb-1.2.2&auto=format&gif-q=60&q=75&s=d670456f4df6fc5b65540a0e7b11e425)  
 
 > ↑ tigのイメージ図
 
