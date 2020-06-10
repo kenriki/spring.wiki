@@ -165,7 +165,7 @@ color  diff-header       default magenta
 color  diff-chunk        black   white
 
 # 差分表示に diff-highlight を使う (要 tig 2.2.1 以降. diff-highlight が $PATH にあること)
-set diff-highlight = true
+#set diff-highlight = true
 
 ```
 ### 参考
@@ -195,7 +195,7 @@ vim config
         # Untracked filesを表示せず，not stagedと，stagedだけの状態を出力する
     stt = status -uno
         # 行ごとの差分じゃなくて，単語レベルでの差分を色付きで表示する
-    #difff = diff --word-diff
+    difff = diff --word-diff
 
 ```
 
