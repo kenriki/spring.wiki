@@ -22,6 +22,11 @@ git log
 git log --oneline
 
 ```
+## git clone
+> オプション一覧あり  
+
+[https://www.atmarkit.co.jp/ait/spv/2003/05/news006.html](https://www.atmarkit.co.jp/ait/spv/2003/05/news006.html)
+
 ## git fetch 
 > マージ処理をしないで最新取得  
 
