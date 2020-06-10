@@ -180,6 +180,9 @@ color  diff-chunk        black   white
 #set diff-highlight = true
 
 ```
+![tig画面](https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.amazonaws.com%2F0%2F35965%2Ffa27f199-41ff-2be9-4b90-b2628b210ec6.png?ixlib=rb-1.2.2&auto=format&gif-q=60&q=75&s=d670456f4df6fc5b65540a0e7b11e425)
+
+
 ### 参考
 [http://jonas.nitro.dk/tig/tigrc.5.html](http://jonas.nitro.dk/tig/tigrc.5.html)
 
@@ -210,7 +213,6 @@ vim config
     difff = diff --word-diff
 
 ```
-![tig画面](https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.amazonaws.com%2F0%2F35965%2Ffa27f199-41ff-2be9-4b90-b2628b210ec6.png?ixlib=rb-1.2.2&auto=format&gif-q=60&q=75&s=d670456f4df6fc5b65540a0e7b11e425)
 
 
 
