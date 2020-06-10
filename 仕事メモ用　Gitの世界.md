@@ -1,6 +1,7 @@
 # Gitメモ
 
 ```diff
++ git 図解追加
 + git cloneのメモを追加
 - .vimrcの内容をコメント化
 + .vimrcの内容を文面修正
