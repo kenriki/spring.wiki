@@ -210,6 +210,7 @@ vim config
     difff = diff --word-diff
 
 ```
+![tig画面](https://images.app.goo.gl/jFWaazaernnSkSX37)
 
 
 
