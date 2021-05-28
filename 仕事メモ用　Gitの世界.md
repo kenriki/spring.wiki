@@ -71,6 +71,26 @@ git merge origin/master
 ```
 ---
 
+## チェックアウト時の新規ファイルが残ってしまう場合の対処
+```bash
+git clean -df
+```
+
+## チェックアウト状態を元に戻す
+```bash
+git checkout .
+```
+
+## リモートリポジトリ追加
+```bash
+git remote add upstream_1 git@../..git
+```
+## 現状リポジトリの確認
+```bash
+git remote -vv
+```
+
+
 ## 今のブランチの場所
 
 ```bash
