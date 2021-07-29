@@ -1,5 +1,7 @@
 # Gitメモ
 
+[[_TOC_]]
+
 ```diff
 + git 図解追加
 + git commit, git pushの説明を追加
