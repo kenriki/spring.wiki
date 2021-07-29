@@ -29,7 +29,7 @@ Java, JavaScript, HTML5,CSS3
 > 2020  
 Java IBM WebSphere Struts
 
-> 2021
+> 2021  
 01-04  
 データ移行   
   VBA要件、設計、製造、テスト  
