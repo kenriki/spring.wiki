@@ -30,9 +30,9 @@ Java, JavaScript, HTML5,CSS3
 Java IBM WebSphere Struts
 
 > 2021
-01-04
-データ移行 
-  VBA要件、設計、製造、テスト
+01-04  
+データ移行   
+  VBA要件、設計、製造、テスト  
 
 05-
 Node.js フロント開発、保守
