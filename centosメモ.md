@@ -42,6 +42,12 @@ Oct 05 10:12:21 localhost.localdomain systemd[1]: Started The Apache HTTP Server
 Hint: Some lines were ellipsized, use -l to show in full.
 ```
 
+# コマンド各種  
+## psはLinux上で現在動作しているプロセスを表示するコマンド  
+```vim
+ps - aux
+```
+
 # 参考  
 
 ## Apache httpd  
